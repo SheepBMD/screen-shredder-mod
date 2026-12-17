@@ -1,11 +1,11 @@
 {
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZGs2K25vSTRLUnhpamdaY0lkZ0Vja0ovNzFiVjM3VEV5aWVsdldNOVBDUGQ2R0FqN2JzcFJ5NS9LRXZPb2lPalNBUmhVQ3lxc3VRRnpaY1JMYitDVDFqVDdDY24vRkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5OTM4CWZpbGU6U2NyZWVuLVNocmVkZGVyLU1vZF8wLjMuMF94NjQtc2V0dXAuZXhlClFIZ0pCWitpTlpYZTkwMzgvaEM1MituaTUyR29DejY4ZUtnNHRBQkttVmd4U3BCUTB0dnQwUWZkYkdxblVSM3M1UnpmRXRCaEVWRjdYQnVlcVlYVkJBPT0K",
-      "url": "https://gitee.com/SheepBMD/screen-shredder-mod/raw/master/Screen-Shredder-Mod_0.3.0_x64-setup.exe"
-    }
-  },
-  "pub_date": "2026-12-17T06:45:38Z",
-  "version": "0.3.0",
-  "notes": "v0.3.0: three delete modes, enhanced thumbnails, U-disk recycle-bin fix, about-window and text updates."
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZGs2K25vSTRLUnhpamdaY0lkZ0Vja0ovNzFiVjM3VEV5aWVsdldNOVBDUGQ2R0FqN2JzcFJ5NS9LRXZPb2lPalNBUmhVQ3lxc3VRRnpaY1JMYitDVDFqVDdDY24vRkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5OTM4CWZpbGU6U2NyZWVuLVNocmVkZGVyLU1vZF8wLjMuMF94NjQtc2V0dXAuZXhlClFIZ0pCWitpTlpYZTkwMzgvaEM1MituaTUyR29DejY4ZUtnNHRBQkttVmd4U3BCUTB0dnQwUWZkYkdxblVSM3M1UnpmRXRCaEVWRjdYQnVlcVlYVkJBPT0K",
+                                             "url":  "https://github.com/SheepBMD/screen-shredder-mod/releases/latest/download/Screen-Shredder-Mod_0.3.0_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-17T06:45:38Z",
+    "version":  "0.3.0",
+    "notes":  "v0.3.0: three delete modes, enhanced thumbnails, U-disk recycle-bin fix, about-window and text updates."
 }
